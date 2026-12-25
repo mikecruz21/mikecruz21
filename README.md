@@ -4,7 +4,7 @@
 
 ## About me
 
-Hi, I'm **Michael Cruz**, a Digital Engineer with a Ph.D. in Mechanical Engineering and a background in Systems Engineering.
+Hi, I'm **Michael Cruz**, a Digital Engineer with a background in Mechanical Engineering and an applied research focus in Systems Engineering.
 
 I work at the intersection of systems architecture, model-based engineering, computational modeling, software development, and artificial intelligence. My passion is building digital engineering environments that connect physical systems, digital models, data, simulations, and intelligent technologies.
 
@@ -54,10 +54,7 @@ Add featured public repositories here as they become available.
 
 My doctoral research focused on developing a **Digital Test Environment (DTE)**: a model-based framework that integrates systems architecture, computational simulation, and automated verification and validation. The research explored how digital engineering can connect engineering models with executable analyses and traceable verification results.
 
-- Ph.D. in Mechanical Engineering
-- M.S. in Systems Engineering
-- B.S. in Mechanical Engineering
-
+[Doctoral Dissertation](https://scholarworks.utep.edu/open_etd/4657/)
 <!-- Add links to publicly available dissertation, publications, or research implementations here. -->
 
 ## Technical toolkit
@@ -77,6 +74,7 @@ I'm always interested in exchanging ideas, learning from others, and collaborati
 
 Feel free to reach out through GitHub or start a conversation in one of my public repositories.
 
+[LinkedIn](www.linkedin.com/in/michael-cruz-ph-d-9695b5212)
 <!-- Optional: add your verified public contact information.
 [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/)
 -->
